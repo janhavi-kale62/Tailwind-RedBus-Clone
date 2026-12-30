@@ -1,0 +1,1800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Booking Online and Train Tickets at Lowest Price - redBus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top" class="bg-white text-slate-800">
+    <input type="checkbox" id="closeOffer" class="hidden">
+    <header class="sticky top-0 z-50 bg-white shadow-sm">
+        <div id="discountBar" class="relative bg-rose-50 border-b text-sm text-center py-2 px-10">
+            Get ₹100 OFF on your first booking —
+            Use code <b>RIDE100</b>
+            <label for="closeOffer" class="absolute right-5 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-700 text-lg cursor-pointer">&times;</label>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-4 md:px-8 py-3">
+            <div class="flex items-center justify-between gap-4">
+                <a href="#top">
+                     <span><img src="./redBus.png" alt="redBus" height="80px" width="80px"></span>
+                </a>
+
+                <nav class="hidden md:flex items-center gap-8 h-16">
+                    <a href="#search"
+                        class="nav-item active text-sm font-semibold">
+
+                        <img
+                            src="./redBus.png" alt="redBus" class="img">
+
+                        <span>
+                            Bus tickets
+                        </span>
+
+                    </a>
+
+                    <a href="#trains"
+                        class="nav-item text-sm font-semibold">
+
+                        <img
+                            src="./redrail.png"
+                            alt="Train" height="50px" width="50px">
+
+                        <span>
+                            Train tickets
+                        </span>
+
+                    </a>
+
+                    <a href="#hotels"
+                        class="nav-item text-sm font-semibold">
+
+                        <img
+                            src="./hotel.png"
+                            alt="Hotel">
+
+                        <span>
+                            Hotels
+                        </span>
+
+                    </a>
+
+                </nav>
+
+                <div
+                    class="hidden md:flex items-center gap-7 text-sm font-medium">
+
+                    <div class="relative group">
+
+                        <button class="hover:text-red-600">
+                            &#9776; &nbsp; Bookings
+                        </button>
+
+
+                        <div
+                            class="hidden group-hover:block
+                                   absolute right-0 top-7 w-64
+                                   bg-white border rounded-xl
+                                   shadow-xl p-3 z-50">
+
+
+                            <div class="border rounded-lg p-3">
+
+                                <b>
+                                    Neeta Travels
+                                </b>
+
+                                <p class="text-xs text-gray-400 mt-1">
+                                    Pune → Mumbai · 17 Sep
+                                </p>
+
+                                <span class="text-xs text-green-700">
+                                    Confirmed
+                                </span>
+
+                            </div>
+
+
+                            <div class="border rounded-lg p-3 mt-2">
+
+                                <b>
+                                    VRL Travels
+                                </b>
+
+                                <p class="text-xs text-gray-400 mt-1">
+                                    Pune → Hyderabad · 20 Sep
+                                </p>
+
+                                <span class="text-xs text-green-700">
+                                    Confirmed
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="relative group">
+
+                        <button class="hover:text-red-600">
+
+                            &quest;
+                            Help
+
+                        </button>
+
+
+                        <div
+                            class="hidden group-hover:block
+                                   absolute right-0 top-7 w-48
+                                   bg-white border rounded-xl
+                                   shadow-xl py-2 z-50">
+
+
+                            <a href="#"
+                                class="block px-4 py-2 hover:bg-gray-50">
+
+                                FAQs
+
+                            </a>
+
+
+                            <a href="#"
+                                class="block px-4 py-2 hover:bg-gray-50">
+
+                                Contact us
+
+                            </a>
+
+
+                            <a href="#"
+                                class="block px-4 py-2 hover:bg-gray-50">
+
+                                Chat with us
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="relative group">
+
+                        <button class="hover:text-red-600 flex items-center gap-2">
+
+                            <img src="./user.png" height="15px" width="15px">Account
+
+                        </button>
+
+
+                        <div
+                            class="hidden group-hover:block
+                                   absolute right-0 top-7 w-48
+                                   bg-white border rounded-xl
+                                   shadow-xl py-2 z-50">
+
+
+                            <a href="#"
+                                class="block px-4 py-2 hover:bg-gray-50">
+
+                                Login
+
+                            </a>
+
+
+                            <a href="#"
+                                class="block px-4 py-2 hover:bg-gray-50">
+
+                                Sign Up
+
+                            </a>
+
+
+                            <a href="#"
+                                class="block px-4 py-2 hover:bg-gray-50">
+
+                                My Profile
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    class="md:hidden text-2xl">
+
+                     &#9776;
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <section id="search"
+        class="relative overflow-hidden">
+
+
+        <div class="hero-bg absolute inset-0"></div>
+
+        <div
+            class="absolute inset-0 bg-black/40">
+        </div>
+
+        <div
+            class="relative max-w-6xl mx-auto
+                   px-4 md:px-8
+                   pt-20 pb-28">
+
+
+            <p class="text-white text-sm font-semibold mb-3">
+                Travel made simple
+            </p>
+
+
+            <h1
+                class="text-white text-4xl md:text-5xl
+                       font-extrabold leading-tight max-w-xl">
+
+                India's No. 1 online
+                <br>
+                bus ticket booking site
+
+            </h1>
+
+
+            <p class="text-white/90 mt-3">
+
+                Book bus tickets quickly and easily.
+
+            </p>
+
+            <div
+                class="bg-white rounded-2xl
+                       shadow-2xl mt-12 overflow-hidden">
+
+
+                <div
+                    class="grid grid-cols-1 md:grid-cols-4">
+
+                    <div
+                        class="field p-5
+                               border-b
+                               md:border-b-0
+                               md:border-r">
+
+
+                        <p class="text-xs text-gray-400">
+                            From
+                        </p>
+
+
+                        <input
+                            type="text"
+                            placeholder="Enter city"
+                            class="w-full mt-2
+                                   font-semibold">
+
+
+                    </div>
+
+                    <div
+                        class="field p-5
+                               border-b
+                               md:border-b-0
+                               md:border-r">
+
+
+                        <p class="text-xs text-gray-400">
+                            To
+                        </p>
+
+
+                        <input
+                            type="text"
+                            placeholder="Enter city"
+                            class="w-full mt-2
+                                   font-semibold">
+
+
+                    </div>
+
+
+                    <div
+                        class="field p-5
+                               border-b
+                               md:border-b-0
+                               md:border-r">
+
+
+                        <p class="text-xs text-gray-400">
+                            Date of Journey
+                        </p>
+
+
+                        <div class="date-selection">
+
+
+                            <input
+                                type="radio"
+                                name="journeyDate"
+                                id="today"
+                                checked>
+
+
+                            <label
+                                for="today"
+                                class="date-btn">
+
+
+                                <strong>
+                                    Today
+                                </strong>
+
+
+                                <span>
+                                    17 Sep
+                                </span>
+
+
+                            </label>
+
+
+                            <input
+                                type="radio"
+                                name="journeyDate"
+                                id="tomorrow">
+
+
+                            <label
+                                for="tomorrow"
+                                class="date-btn">
+
+
+                                <strong>
+                                    Tomorrow
+                                </strong>
+
+
+                                <span>
+                                    18 Sep
+                                </span>
+
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        class="field women-field p-5">
+
+
+                        <div class="women-info">
+
+
+                            <div class="women-icon">
+                                <img src="./women.png" alt="women" height="30px" width="30px">
+                            </div>
+
+
+                            <div>
+
+                                <p
+                                    class="text-xs text-gray-400">
+
+                                    Booking for
+
+                                </p>
+
+
+                                <strong>
+                                    Women
+                                </strong>
+
+
+                                <p class="know-more">
+                                    Know more
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <input
+                            type="checkbox"
+                            id="womenToggle"
+                            class="women-checkbox">
+
+
+                        <label
+                            for="womenToggle"
+                            class="women-toggle">
+
+
+                            <span
+                                class="toggle-circle">
+                            </span>
+
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <div class="text-center py-5">
+
+
+                    <a
+                        href="#search"
+                        class="inline-block
+                               bg-red-600
+                               hover:bg-red-700
+                               text-white
+                               font-bold
+                               px-20 py-3
+                               rounded-full
+                               shadow-lg
+                               transition">
+
+
+                        &#128269; &nbsp; Search buses
+
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =====================================================
+                            TRAIN SECTION
+    ====================================================== -->
+
+    <section
+        id="trains"
+        class="max-w-6xl mx-auto
+               px-4 md:px-8 py-8">
+
+
+        <div
+            class="bg-sky-50
+                   rounded-2xl p-6 md:p-8">
+
+
+            <div
+                class="flex flex-col
+                       md:flex-row
+                       justify-between
+                       items-center gap-6">
+
+
+                <div>
+
+                    <div
+                        class="flex items-center gap-3">
+
+
+                        <img
+                            src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=400&q=80"
+                            alt="Train"
+                            class="w-20 h-14
+                                   object-cover
+                                   rounded-lg">
+
+
+                        <div>
+
+                            <p class="font-bold text-lg">
+                                Book trains for festivals
+                            </p>
+
+                            <p class="text-xs text-gray-400">
+                                Book now to get confirmed ticket
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <p class="text-sm text-gray-600 mt-5">
+
+                        Get
+                        <b>₹60 off</b>
+                        using code
+
+                        <span
+                            class="text-red-600 font-bold">
+
+                            SUPERB60
+
+                        </span>
+
+                    </p>
+
+                </div>
+
+
+                <div class="flex gap-3">
+
+
+                    <div
+                        class="border bg-white
+                               rounded-lg px-7 py-3
+                               text-center">
+
+
+                        <b>
+                            Oct
+                        </b>
+
+
+                        <p class="text-xs text-gray-500">
+                            Dussehra
+                        </p>
+
+                    </div>
+
+
+                    <div
+                        class="border-2 border-sky-600
+                               bg-white rounded-lg
+                               px-7 py-3 text-center">
+
+
+                        <b>
+                            Nov
+                        </b>
+
+
+                        <p class="text-xs text-sky-600">
+                            Diwali
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+                            OFFERS
+    ====================================================== -->
+
+    <section
+        id="offers"
+        class="max-w-6xl mx-auto
+               px-4 md:px-8 py-10">
+
+
+        <div
+            class="flex justify-between items-center">
+
+
+            <h2 class="text-xl font-bold">
+                Offers for you
+            </h2>
+
+
+            <a href="#"
+                class="text-indigo-600 font-semibold">
+
+                View more
+
+            </a>
+
+        </div>
+
+
+        <div class="flex gap-3 mt-5 mb-4">
+
+
+            <button
+                class="bg-rose-100
+                       px-5 py-2 rounded-lg
+                       font-semibold">
+
+                All
+
+            </button>
+
+
+            <button
+                class="border px-5 py-2
+                       rounded-lg
+                       hover:bg-rose-50
+                       hover:border-red-500
+                       transition">
+
+                Bus
+
+            </button>
+
+
+            <button
+                class="border px-5 py-2
+                       rounded-lg
+                       hover:bg-rose-50
+                       hover:border-red-500
+                       transition">
+
+                Train
+
+            </button>
+
+
+            <button
+                class="border px-5 py-2
+                       rounded-lg
+                       hover:bg-rose-50
+                       hover:border-red-500
+                       transition">
+
+                Hotel
+
+            </button>
+
+        </div>
+
+
+        <div
+            class="grid grid-cols-1
+                   md:grid-cols-4 gap-4">
+
+
+            <!-- OFFER 1 -->
+            <div class="offer-card">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlcD0ds_FgJGVnebH32YsqAic6u9fe0KQyIMzVhV45OQ&s=10"
+                    alt="Bus Offer">
+
+
+                <div class="offer-text">
+
+                    <div>
+
+                        <span class="offer-label">
+                            Bus
+                        </span>
+
+                        <h3 class="font-bold text-lg mt-4">
+
+                            Save up to Rs 300
+                            on bus tickets
+
+                        </h3>
+
+                        <p class="text-sm mt-2">
+                            Valid till 23 Sep
+                        </p>
+
+                    </div>
+
+
+                    <span class="offer-code">
+                        &#9750; FESTIVE300
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- OFFER 2 -->
+            <div class="offer-card">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVyFlu-tdjKnZDsylMmt3AeUpHGme9-YhzQgAdoLQKdA&s=10"
+                    alt="Bus Offer">
+
+
+                <div class="offer-text">
+
+                    <div>
+
+                        <span class="offer-label">
+                            Bus
+                        </span>
+
+                        <h3 class="font-bold text-lg mt-4">
+
+                            Save up to Rs 250
+                            on bus tickets
+
+                        </h3>
+
+                        <p class="text-sm mt-2">
+                            Valid till 30 Sep
+                        </p>
+
+                    </div>
+
+
+                    <span class="offer-code">
+                        &#9750; FIRST
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- OFFER 3 -->
+            <div class="offer-card">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZdOSf0YU6vrFUrsuz_fC6byCUtTs9oc806XCHQ3xdrw&s=10"
+                    alt="Bus Offer">
+
+
+                <div class="offer-text">
+
+                    <div>
+
+                        <span class="offer-label">
+                            Bus
+                        </span>
+
+                        <h3 class="font-bold text-lg mt-4">
+
+                            Save up to Rs 300
+                            with Axis Bank Credit Cards
+
+                        </h3>
+
+                        <p class="text-sm mt-2">
+                            Valid till 30 Sep
+                        </p>
+
+                    </div>
+
+
+                    <span class="offer-code">
+                        &#9750; AXIS300
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- OFFER 4 -->
+            <div class="offer-card">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQNbBoaBTmQ-MLw4f2OA2LLePr8ciNe6XSOQrVEqUSqA&s=10"
+                    alt="Travel Offer">
+
+
+                <div class="offer-text">
+
+                    <div>
+
+                        <span class="offer-label">
+                            Bus
+                        </span>
+
+                        <h3 class="font-bold text-lg mt-4">
+
+                            Save up to Rs 200
+                            on Primo operators.
+
+                        </h3>
+
+                        <p class="text-sm mt-2">
+                            Valid till 30 Sep
+                        </p>
+
+                    </div>
+
+
+                    <span class="offer-code">
+                        &#9750; PRIMODAY
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+                            GETAWAYS
+    ====================================================== -->
+
+    <section class="getaway-wrap">
+
+        <div
+            class="max-w-6xl mx-auto
+                   px-4 md:px-8 py-12">
+
+
+            <div
+                class="grid grid-cols-1
+                       md:grid-cols-2
+                       gap-10 items-center">
+
+
+                <div
+                    class="grid grid-cols-2 gap-4">
+
+
+                    <img
+                        src="https://images.unsplash.com/photo-1544644181-1484b3fdfc62?w=500&q=80"
+                        alt="Ooty"
+                        class="photo">
+
+
+                    <img
+                        src="https://images.unsplash.com/photo-1548013146-72479768bada?w=500&q=80"
+                        alt="Mysuru"
+                        class="photo">
+
+
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_ZAmjrFc1LUznbibErbsBx8bwHDdghJehzha1TFYBzQ&s=10"
+                        alt="Kodaikanal"
+                        class="photo">
+
+
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgxOuzhCAZTQnicNejttyuBTEQPR75nYAnhbBgE8YpqQ&s=10"
+                        alt="Tirupati"
+                        class="photo">
+
+                </div>
+
+
+                <div>
+
+                    <p class="text-red-600 text-sm font-semibold">
+                        Introducing Getaways
+                    </p>
+
+
+                    <h2 class="text-3xl font-bold mt-2">
+
+                        Hey, ready for a
+                        weekend getaway?
+
+                    </h2>
+
+
+                    <p class="text-gray-500 mt-2">
+
+                        Handpicked destinations for you.
+
+                    </p>
+
+
+                    <div
+                        class="flex flex-wrap gap-2 mt-5">
+
+
+                        <span
+                            class="bg-white border
+                                   px-4 py-2
+                                   rounded-full text-sm">
+
+                            Ooty
+
+                        </span>
+
+
+                        <span
+                            class="bg-white border
+                                   px-4 py-2
+                                   rounded-full text-sm">
+
+                            Mysuru
+
+                        </span>
+
+
+                        <span
+                            class="bg-white border
+                                   px-4 py-2
+                                   rounded-full text-sm">
+
+                            Kodaikanal
+
+                        </span>
+
+
+                        <span
+                            class="bg-white border
+                                   px-4 py-2
+                                   rounded-full text-sm">
+
+                            Tirupati
+
+                        </span>
+
+                    </div>
+
+
+                    <button
+                        class="mt-5 bg-red-100
+                               text-red-600
+                               px-6 py-2
+                               rounded-full
+                               font-semibold">
+
+                        Explore all
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+                            WHAT'S NEW
+    ====================================================== -->
+
+    <section
+        class="max-w-6xl mx-auto
+               px-4 md:px-8 py-10">
+
+
+        <h2 class="text-xl font-bold">
+            What's new
+        </h2>
+
+
+        <div
+            class="grid grid-cols-1
+                   md:grid-cols-4 gap-4 mt-5">
+
+
+            <!-- CARD 1 -->
+            <div class="new-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=700&q=85"
+                    alt="Travel">
+
+
+                <div>
+
+                    <p class="text-xs font-bold">
+                        &#9825; TRAVEL PROTECTION
+                    </p>
+
+                    <h3 class="font-bold text-xl mt-3">
+                        Seamless Travel Protection
+                    </h3>
+
+                    <p class="text-xs mt-2">
+                        Cancellation, delay & baggage cover.
+                    </p>
+
+                    <button
+                        class="bg-white text-black
+                               px-4 py-2 rounded
+                               mt-5 text-sm font-bold">
+
+                        Get Started
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CARD 2 -->
+            <div class="new-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=700&q=85"
+                    alt="Cancellation">
+
+
+                <div>
+
+                    <h3 class="font-bold text-xl">
+                        Free Cancellation
+                    </h3>
+
+                    <p class="text-sm mt-2">
+                        Get 100% refund on cancellation.
+                    </p>
+
+                    <a href="#"
+                        class="underline text-sm block mt-6">
+
+                        Know more →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CARD 3 -->
+            <div class="new-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=700&q=85"
+                    alt="Bus Timetable">
+
+
+                <div>
+
+                    <h3 class="font-bold text-xl">
+                        Bus timetable
+                    </h3>
+
+                    <p class="text-sm mt-2">
+                        Get local bus timings between cities.
+                    </p>
+
+                    <a href="#"
+                        class="font-bold block mt-6">
+
+                        Learn more →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CARD 4 -->
+            <div class="new-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?w=700&q=85"
+                    alt="FlexiTicket">
+
+
+                <div>
+
+                    <h3 class="font-bold text-xl">
+                        FlexiTicket
+                    </h3>
+
+                    <p class="text-sm mt-2">
+                        Benefits on date change & cancellation.
+                    </p>
+
+                    <a href="#"
+                        class="font-bold block mt-6">
+
+                        Know More →
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+                        GOVERNMENT BUSES
+    ====================================================== -->
+
+    <section class="bg-gray-50">
+
+        <div
+            class="max-w-6xl mx-auto
+                   px-4 md:px-8 py-10">
+
+
+            <h2 class="text-xl font-bold">
+                Government Buses
+            </h2>
+
+
+            <div
+                class="grid grid-cols-1
+                       sm:grid-cols-2
+                       lg:grid-cols-4
+                       gap-4 mt-5">
+
+
+                <!-- APSRTC -->
+                <div class="gov-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=600&q=85"
+                        alt="APSRTC">
+
+
+                    <div class="gov-body">
+
+                        <div
+                            class="flex justify-between items-center">
+
+                            <h3 class="font-bold">
+                                APSRTC
+                            </h3>
+
+                            <span class="rating">
+                                &#9733; 3.85
+                            </span>
+
+                        </div>
+
+
+                        <p class="text-xs text-gray-500 mt-2">
+                            Andhra Pradesh State Road Transport
+                        </p>
+
+
+                        <p class="text-sm mt-4">
+                            1539 services including Garuda,
+                            Garuda Plus and more.
+                        </p>
+
+
+                        <div class="partner mt-4 flex items-center gap-2">
+                            <img src="./redBus.png" height="20px" width="20px"> Official booking partner
+                        </div>
+
+                    </div>
+
+
+                    <div class="gov-bottom">
+                        24*7 customer service
+                    </div>
+
+                </div>
+
+
+
+                <!-- TGSRTC -->
+                <div class="gov-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=600&q=85"
+                        alt="TGSRTC">
+
+
+                    <div class="gov-body">
+
+                        <div
+                            class="flex justify-between items-center">
+
+                            <h3 class="font-bold">
+                                TGSRTC
+                            </h3>
+
+                            <span class="rating">
+                                &#9733; 3.71
+                            </span>
+
+                        </div>
+
+
+                        <p class="text-xs text-gray-500 mt-2">
+                            Telangana State Road Transport
+                        </p>
+
+
+                        <p class="text-sm mt-4">
+                            1450 services including Garuda Plus.
+                        </p>
+
+
+                        <div class="partner mt-4 flex items-center gap-2">
+                            <img src="./redBus.png" height="20px" width="20px"> Official booking partner
+                        </div>
+
+                    </div>
+
+
+                    <div class="gov-bottom">
+                        24*7 customer service
+                    </div>
+
+                </div>
+
+
+
+                <!-- KERALA -->
+                <div class="gov-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1557223562-6c77ef16210f?w=600&q=85"
+                        alt="Kerala RTC">
+
+
+                    <div class="gov-body">
+
+                        <div
+                            class="flex justify-between items-center">
+
+                            <h3 class="font-bold">
+                                KERALA RTC
+                            </h3>
+
+                            <span class="rating">
+                                &#9733; 3.85
+                            </span>
+
+                        </div>
+
+
+                        <p class="text-xs text-gray-500 mt-2">
+                            Kerala State Road Transport
+                        </p>
+
+
+                        <p class="text-sm mt-4">
+                            940 services including AC Multiaxle Plus.
+                        </p>
+
+
+                        <div class="partner mt-4 flex items-center gap-2">
+                            <img src="./redBus.png" height="20px" width="20px"> Official booking partner
+                        </div>
+
+                    </div>
+
+
+                    <div class="gov-bottom">
+                        24*7 customer service
+                    </div>
+
+                </div>
+
+
+
+                <!-- KTCL -->
+                <div class="gov-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=600&q=85"
+                        alt="KTCL">
+
+
+                    <div class="gov-body">
+
+                        <div
+                            class="flex justify-between items-center">
+
+                            <h3 class="font-bold">
+                                KTCL
+                            </h3>
+
+                            <span class="rating">
+                                &#9733; 3.83
+                            </span>
+
+                        </div>
+
+
+                        <p class="text-xs text-gray-500 mt-2">
+                            Kadamba Transport Corporation
+                        </p>
+
+
+                        <p class="text-sm mt-4">
+                            60 services including Volvo buses Plus.
+                        </p>
+
+
+                        <div class="partner mt-4 flex items-center gap-2">
+                            <img src="./redBus.png" height="20px" width="20px"> Official booking partner
+                        </div>
+
+                    </div>
+
+
+                    <div class="gov-bottom">
+                        24*7 customer service
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+                            TESTIMONIALS
+    ====================================================== -->
+
+    <section
+        class="max-w-6xl mx-auto
+               px-4 md:px-8 py-10">
+
+
+        <h2 class="text-xl font-bold">
+            Testimonials
+        </h2>
+
+
+        <p class="text-sm text-gray-500 mt-1">
+            Hear from our satisfied customers in their own words.
+        </p>
+
+
+        <div
+            class="grid grid-cols-1
+                   md:grid-cols-3 gap-5 mt-5">
+
+
+            <div
+                class="border rounded-xl p-5
+                       hover:shadow-md transition">
+
+                <p>
+                    “Best on-time service with comfortable seats.”
+                </p>
+
+                <b class="block mt-4">
+                    Amol
+                </b>
+
+                <small class="text-gray-400">
+                    redBus customer
+                </small>
+
+            </div>
+
+
+            <div
+                class="border rounded-xl p-5
+                       hover:shadow-md transition">
+
+                <p>
+                    “The driver was very good-natured and well service.”
+                </p>
+
+                <b class="block mt-4">
+                    Debaditya
+                </b>
+
+                <small class="text-gray-400">
+                    redBus customer
+                </small>
+
+            </div>
+
+
+            <div
+                class="border rounded-xl p-5
+                       hover:shadow-md transition">
+
+                <p>
+                    “Bus was clean and the journey was smooth.”
+                </p>
+
+                <b class="block mt-4">
+                    Sachin
+                </b>
+
+                <small class="text-gray-400">
+                    redBus customer
+                </small>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section
+    style="
+        width: 100%;
+        max-width: 1520px;
+        margin: 0 auto;
+        padding: 2px 8px 10px;
+    "
+>
+
+    <div
+        style="
+            height: 300px;
+            border-radius: 18px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 30px 55px;
+            color: white;
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(0,24,39,0.95),
+                    rgba(0,24,39,0.68),
+                    rgba(0,0,0,0.42)
+                ),
+                url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV0dXeR_aNqAdFsJs9M72ODCETPZfDJ8r45Wg7S1v-8Q&s=10');
+            background-size: cover;
+            background-position: center;
+        "
+    >
+
+        <!-- LEFT -->
+
+        <div
+            style="
+                width: 47%;
+                color: white;
+            "
+        >
+
+            <div
+                style="
+                    font-size: 22px;
+                    margin-bottom: 8px;
+                "
+            >
+                <img src="./icon.png" height="50px" width="50px">
+            </div>
+
+            <h2
+                style="
+                    margin: 0;
+                    font-size: 28px;
+                    line-height: 1.2;
+                    font-weight: 700;
+                    color: white;
+                "
+            >
+                Grab 10% off now
+            </h2>
+
+            <p
+                style="
+                    margin: 10px 0 0;
+                    font-size: 19px;
+                    line-height: 1.3;
+                    font-weight: 600;
+                    color: white;
+                "
+            >
+                Download App to unlock offer!
+            </p>
+
+        </div>
+
+
+        <!-- RIGHT -->
+
+        <div
+            style="
+                width: 51%;
+                display: flex;
+                justify-content: center;
+            "
+        >
+
+            <div
+                style="
+                    width: 100%;
+                    height: 200px;
+                    padding: 22px 18px;
+                    border-radius: 18px;
+                    background: rgba(20,20,20,0.55);
+                    backdrop-filter: blur(5px);
+                    display: flex;
+                    align-items: center;
+                    gap: 18px;
+                "
+            >
+
+                <!-- STORE BUTTONS -->
+
+                <div
+                    style="
+                        display: flex;
+                        flex-direction: column;
+                        gap: 18px;
+                    "
+                >
+
+                    <!-- GOOGLE PLAY -->
+
+                    <div
+                        style="
+                            width: 190px;
+                            height: 55px;
+                            border: 1.5px solid #777;
+                            border-radius: 9px;
+                            background: #000;
+                            display: flex;
+                            align-items: center;
+                            padding: 6px 12px;
+                            gap: 9px;
+                        "
+                    >
+
+                        <div
+                            style="
+                                font-size: 26px;
+                                color: #32d574;
+                            "
+                        >
+                            <img src="./playstore.png" height="25px" width="25px">
+                        </div>
+
+                        <div>
+
+                            <small
+                                style="
+                                    display: block;
+                                    font-size: 10px;
+                                    line-height: 12px;
+                                    color: white;
+                                "
+                            >
+                                GET IT ON
+                            </small>
+
+                            <strong
+                                style="
+                                    display: block;
+                                    font-size: 22px;
+                                    line-height: 22px;
+                                    font-weight: 500;
+                                    color: white;
+                                    white-space: nowrap;
+                                "
+                            >
+                                Google Play
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- APP STORE -->
+
+                    <div
+                        style="
+                            width: 190px;
+                            height: 55px;
+                            border: 1.5px solid #777;
+                            border-radius: 9px;
+                            background: #000;
+                            display: flex;
+                            align-items: center;
+                            padding: 6px 12px;
+                            gap: 9px;
+                        "
+                    >
+
+                        <div
+                            style="
+                                font-size: 25px;
+                                color: white;
+                            "
+                        >
+                            <img src="./apple icon.png" height="30px" width="30px">
+                        </div>
+
+                        <div>
+
+                            <small
+                                style="
+                                    display: block;
+                                    font-size: 10px;
+                                    line-height: 12px;
+                                    color: white;
+                                "
+                            >
+                                Download on the
+                            </small>
+
+                            <strong
+                                style="
+                                    display: block;
+                                    font-size: 22px;
+                                    line-height: 22px;
+                                    font-weight: 500;
+                                    color: white;
+                                    white-space: nowrap;
+                                "
+                            >
+                                App Store
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RATINGS -->
+
+                <div
+                    style="
+                        display: flex;
+                        flex-direction: column;
+                        gap: 20px;
+                        min-width: 170px;
+                        color: white;
+                    "
+                >
+
+                    <div>
+
+                        <div
+                            style="
+                                display: flex;
+                                align-items: center;
+                                gap: 5px;
+                            "
+                        >
+
+                            <span
+                                style="
+                                    font-size: 18px;
+                                    color: white;
+                                "
+                            >
+                                &#9733;
+                            </span>
+
+                            <span
+                                style="
+                                    font-size: 22px;
+                                    font-weight: 700;
+                                    color: white;
+                                "
+                            >
+                                4.6
+                            </span>
+
+                        </div>
+
+                        <p
+                            style="
+                                margin: 4px 0 0;
+                                font-size: 13px;
+                                white-space: nowrap;
+                                color: white;
+                            "
+                        >
+                            10 crore+ Downloads
+                        </p>
+
+                    </div>
+
+
+                    <div>
+
+                        <div
+                            style="
+                                display: flex;
+                                align-items: center;
+                                gap: 5px;
+                            "
+                        >
+
+                            <span
+                                style="
+                                    font-size: 18px;
+                                    color: white;
+                                "
+                            >
+                                &#9733;
+                            </span>
+
+                            <span
+                                style="
+                                    font-size: 22px;
+                                    font-weight: 700;
+                                    color: white;
+                                "
+                            >
+                                4.7
+                            </span>
+
+                        </div>
+
+                        <p
+                            style="
+                                margin: 4px 0 0;
+                                font-size: 13px;
+                                white-space: nowrap;
+                                color: white;
+                            "
+                        >
+                            1.5 crore+ Downloads
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- QR -->
+
+                <div
+                    style="
+                        width: 115px;
+                        height: 115px;
+                        background: white;
+                        padding: 6px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        flex-shrink: 0;
+                    "
+                >
+
+                    <img
+                        src="https://api.qrserver.com/v1/create-qr-code/?size=130x130&data=https://www.google.com"
+                        alt="QR Code"
+                        style="
+                            width: 103px;
+                            height: 103px;
+                            display: block;
+                        "
+                    >
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>

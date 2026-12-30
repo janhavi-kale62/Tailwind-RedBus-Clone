@@ -1,0 +1,836 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    color: #1f2937;
+    background: #ffffff;
+}
+
+input {
+    border: none;
+}
+
+input:focus {
+    outline: none;
+}
+
+input::placeholder {
+    color: #9ca3af;
+}
+
+
+/* =====================================================
+                        SCROLLBAR
+===================================================== */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #e5b6c6;
+    border-radius: 10px;
+}
+
+
+/* =====================================================
+                        DISCOUNT BAR
+===================================================== */
+
+#closeOffer:checked ~ header #discountBar {
+    display: none;
+}
+
+
+/* =====================================================
+                        NAVIGATION
+===================================================== */
+
+.nav-item {
+    min-width: 80px;
+
+    text-align: center;
+
+    color: #555;
+
+    transition: all 0.2s ease;
+}
+
+.nav-item:hover {
+    color: #e21b2d;
+}
+
+.nav-item img {
+    display: block;
+
+    width: 42px;
+    height: 32px;
+
+    object-fit: contain;
+
+    margin: 0 auto 4px;
+}
+
+.nav-item.active {
+    color: #e21b2d;
+
+    border-bottom: 3px solid #e21b2d;
+
+    padding-bottom: 9px;
+}
+
+
+/* =====================================================
+                        HERO BACKGROUND
+===================================================== */
+
+.hero-bg {
+    background-image: url(
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvaGN-pEapk0cK1kg9IAmib-TKzfG70pMsorRIyY-1dA&s=10"
+    );
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+}
+
+
+/* =====================================================
+                        HERO BUS
+===================================================== */
+
+.hero-bus {
+    position: absolute;
+
+    right: 20%;
+
+    bottom: 65px;
+
+    width: 280px;
+
+    height: 150px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 15px 30px rgba(0, 0, 0, 0.3);
+
+    transform: rotate(-2deg);
+
+    z-index: 2;
+}
+
+
+/* =====================================================
+                        SEARCH FIELD
+===================================================== */
+
+.field {
+    min-height: 90px;
+
+    background: #ffffff;
+}
+
+.field input {
+    background: transparent;
+
+    font-size: 15px;
+}
+
+.field input::placeholder {
+    transition: 0.2s ease;
+}
+
+.field input:focus::placeholder {
+    opacity: 0.5;
+}
+
+
+/* =====================================================
+                        DATE SELECTION
+===================================================== */
+
+.date-selection {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-top: 9px;
+}
+
+
+/* Hide radio buttons */
+
+.date-selection input {
+    display: none;
+}
+
+
+/* Date button */
+
+.date-btn {
+    min-width: 82px;
+
+    padding: 8px 12px;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 10px;
+
+    background: #ffffff;
+
+    cursor: pointer;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    transition:
+        background 0.25s ease,
+        border 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+
+    user-select: none;
+}
+
+
+/* Date title */
+
+.date-btn strong {
+    font-size: 13px;
+
+    color: #222222;
+
+    transition: color 0.25s ease;
+}
+
+
+/* Date */
+
+.date-btn span {
+    font-size: 11px;
+
+    color: #888888;
+
+    margin-top: 2px;
+
+    transition: color 0.25s ease;
+}
+
+
+/* =====================================================
+                    TODAY / TOMORROW HOVER
+===================================================== */
+
+.date-btn:hover {
+    background: #fff0f0;
+
+    border-color: #e21b2d;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 14px rgba(226, 27, 45, 0.16);
+}
+
+.date-btn:hover strong {
+    color: #e21b2d;
+}
+
+.date-btn:hover span {
+    color: #e21b2d;
+}
+
+
+/* =====================================================
+                    SELECTED DATE
+===================================================== */
+
+.date-selection input:checked + .date-btn {
+    background: #ffe1e1;
+
+    border-color: #e21b2d;
+
+    box-shadow:
+        0 4px 12px rgba(226, 27, 45, 0.15);
+}
+
+.date-selection input:checked + .date-btn strong {
+    color: #d71920;
+}
+
+.date-selection input:checked + .date-btn span {
+    color: #d71920;
+}
+
+
+/* =====================================================
+                    WOMEN SECTION
+===================================================== */
+
+.women-field {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 12px;
+}
+
+.women-info {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+/* Women icon */
+
+.women-icon {
+    width: 42px;
+
+    height: 42px;
+
+    border-radius: 50%;
+
+    background: #fff0f0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 21px;
+}
+
+
+/* Know more */
+
+.know-more {
+    color: #4f46e5;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    margin-top: 3px;
+
+    cursor: pointer;
+
+    transition: color 0.2s ease;
+}
+
+.know-more:hover {
+    color: #e21b2d;
+
+    text-decoration: underline;
+}
+
+
+/* =====================================================
+                        WOMEN TOGGLE
+===================================================== */
+
+.women-checkbox {
+    display: none;
+}
+
+
+/* Toggle body */
+
+.women-toggle {
+    width: 54px;
+
+    height: 30px;
+
+    padding: 3px;
+
+    border-radius: 30px;
+
+    background: #d1d5db;
+
+    border: 1px solid #b8b8b8;
+
+    display: flex;
+
+    align-items: center;
+
+    cursor: pointer;
+
+    flex-shrink: 0;
+
+    transition:
+        background 0.3s ease,
+        border 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* Toggle circle */
+
+.toggle-circle {
+    width: 22px;
+
+    height: 22px;
+
+    background: #555555;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 2px 5px rgba(0, 0, 0, 0.2);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+
+/* Toggle hover */
+
+.women-toggle:hover {
+    border-color: #e21b2d;
+
+    box-shadow:
+        0 4px 10px rgba(226, 27, 45, 0.18);
+}
+
+
+/* Toggle ON */
+
+.women-checkbox:checked + .women-toggle {
+    background: #e21b2d;
+
+    border-color: #e21b2d;
+}
+
+
+/* Circle moves right */
+
+.women-checkbox:checked
++ .women-toggle
+.toggle-circle {
+
+    background: #ffffff;
+
+    transform: translateX(23px);
+}
+
+
+/* =====================================================
+                        OFFER CARDS
+===================================================== */
+
+.offer-card {
+    height: 215px;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    position: relative;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.offer-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.offer-card img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.offer-text {
+    position: absolute;
+
+    inset: 0;
+
+    padding: 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    color: #111111;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.94),
+            rgba(255, 255, 255, 0.08)
+        );
+}
+
+.offer-label {
+    display: inline-block;
+
+    background: #666666;
+
+    color: #ffffff;
+
+    padding: 5px 9px;
+
+    border-radius: 5px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+}
+
+.offer-code {
+    display: inline-flex;
+
+    width: max-content;
+
+    padding: 8px 14px;
+
+    border-radius: 30px;
+
+    background: #ffffff;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    box-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+
+/* =====================================================
+                        GETAWAYS
+===================================================== */
+
+.getaway-wrap {
+    background: #f5f5fa;
+}
+
+.photo {
+    width: 100%;
+
+    height: 160px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 3px 10px rgba(0, 0, 0, 0.12);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.photo:hover {
+    transform: scale(1.03) rotate(0deg);
+
+    box-shadow:
+        0 10px 20px rgba(0, 0, 0, 0.18);
+}
+
+
+/* Slightly tilted images */
+
+.photo:nth-child(1) {
+    transform: rotate(-3deg);
+}
+
+.photo:nth-child(2) {
+    transform: rotate(3deg);
+}
+
+.photo:nth-child(3) {
+    transform: rotate(-2deg);
+}
+
+.photo:nth-child(4) {
+    transform: rotate(3deg);
+}
+
+
+/* =====================================================
+                        WHAT'S NEW
+===================================================== */
+
+.new-card {
+    height: 200px;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    position: relative;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.new-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.new-card img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.new-card > div {
+    position: absolute;
+
+    inset: 0;
+
+    padding: 18px;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.75),
+            rgba(0, 0, 0, 0.05)
+        );
+}
+
+
+/* =====================================================
+                    GOVERNMENT BUS CARDS
+===================================================== */
+
+.gov-card {
+    overflow: hidden;
+
+    background: #ffffff;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.08);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.gov-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 12px 25px rgba(0, 0, 0, 0.14);
+}
+
+.gov-card > img {
+    width: 100%;
+
+    height: 125px;
+
+    object-fit: cover;
+}
+
+.gov-body {
+    padding: 16px;
+}
+
+.rating {
+    background: #087f23;
+
+    color: #ffffff;
+
+    border-radius: 5px;
+
+    padding: 4px 8px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+}
+
+.partner {
+    background: #f4f4f8;
+
+    border-radius: 7px;
+
+    padding: 7px;
+
+    text-align: center;
+
+    font-size: 11px;
+}
+
+.gov-bottom {
+    background: #ffe2e2;
+
+    padding: 10px;
+
+    text-align: center;
+
+    font-size: 12px;
+
+    font-weight: 700;
+}
+
+
+/* =====================================================
+                        BUTTONS
+===================================================== */
+
+button,
+a {
+    transition:
+        color 0.2s ease,
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* =====================================================
+                        RESPONSIVE
+===================================================== */
+
+@media (max-width: 1024px) {
+
+    .hero-bus {
+        right: 8%;
+
+        width: 230px;
+
+        height: 125px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .hero-bus {
+        right: 5%;
+
+        bottom: 125px;
+
+        width: 180px;
+
+        height: 100px;
+    }
+
+
+    .date-selection {
+        width: 100%;
+    }
+
+
+    .date-btn {
+        flex: 1;
+
+        min-width: 0;
+
+        padding: 8px 5px;
+    }
+
+
+    .women-field {
+        min-height: 85px;
+    }
+
+
+    .offer-card {
+        height: 210px;
+    }
+
+
+    .new-card {
+        height: 210px;
+    }
+
+
+    .photo {
+        height: 145px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .hero-bus {
+        display: none;
+    }
+
+
+    .date-btn strong {
+        font-size: 12px;
+    }
+
+
+    .date-btn span {
+        font-size: 10px;
+    }
+
+
+    .women-toggle {
+        width: 50px;
+
+        height: 28px;
+    }
+
+
+    .toggle-circle {
+        width: 20px;
+
+        height: 20px;
+    }
+
+
+    .women-checkbox:checked
+    + .women-toggle
+    .toggle-circle {
+
+        transform: translateX(21px);
+    }
+
+}
